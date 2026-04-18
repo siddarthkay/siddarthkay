@@ -21,6 +21,7 @@ Currently contributing to [Logos](https://logos.co) and its ecosystem: [Waku](ht
 
 | Project | Description | Stars |
 |---|---|---|
+| [syncthing-app](https://github.com/siddarthkay/syncthing-app) | SyncUp -> open-source Syncthing client for iPhone and Android, with the daemon embedded via gomobile | ![](https://img.shields.io/github/stars/siddarthkay/syncthing-app?style=flat&logo=github&labelColor=black&color=black) |
 | [react-native-go](https://github.com/siddarthkay/react-native-go) | Starter template bridging a Go backend with a React Native client | ![](https://img.shields.io/github/stars/siddarthkay/react-native-go?style=flat&logo=github&labelColor=black&color=black) |
 | [react-native-nim](https://github.com/siddarthkay/react-native-nim) | Starter template connecting a Nim backend with React Native | ![](https://img.shields.io/github/stars/siddarthkay/react-native-nim?style=flat&logo=github&labelColor=black&color=black) |
 
