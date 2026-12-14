@@ -1,62 +1,64 @@
 # Siddarth Kumar
 
-Building open-source infrastructure for a freer internet —> web systems, hardware wallets, and p2p networks.
+Build, release and infrastructure engineer. I ship mobile apps and run the CI/CD and servers behind them.
 
-Currently contributing to [Logos](https://logos.co) and its ecosystem: [Waku](https://waku.org), [Codex](https://codex.storage), [Nimbus](https://nimbus.team), and [Nomos](https://nomos.tech).
+DevOps Engineer at [IFT](https://free.technology), working across [Status](https://status.app), [Nimbus](https://nimbus.team) and [Logos](https://logos.co). Before that, Senior React Native Developer at Status.
 
 ---
 
 ### What I work on
 
-- **Frontend & Design Systems** -> Next.js web platforms, component libraries, Docusaurus plugins, design tokens
-- **Blockchain & Web3** -> Ethereum clients, beacon chain, smart contracts
-- **Hardware Wallets** -> [Keycard](https://keycard.tech) ecosystem (Go, Java, Swift, Kotlin, C)
-- **Infrastructure** -> NixOS, CI/CD pipelines, Ethereum staking on Holesky & Lido
+- **Build and release engineering** -> mobile CI/CD for the Status app, built from scratch: signed Android and iOS builds to Google Play, TestFlight and F-Droid, reproducible F-Droid builds, Flatpak packaging
+- **Infrastructure** -> production deployments and on-call for Ethereum node fleets with Ansible, Terraform, Consul and Nix
+- **Ethereum validators** -> Lido node operator infrastructure at Develp GmbH ([independent on-chain record](https://app.roundbeat.com/operator/1/33/evidence?time=30d))
+- **Mobile** -> React Native apps backed by Go and Nim, on the App Store and F-Droid
 
 ---
 
-### Notable projects
-
-**React Native × Native Backends**
+### Projects
 
 | Project | Description | Stars |
 |---|---|---|
-| [syncthing-app](https://github.com/siddarthkay/syncthing-app) | SyncUp -> open-source Syncthing client for iPhone and Android, with the daemon embedded via gomobile | ![](https://img.shields.io/github/stars/siddarthkay/syncthing-app?style=flat&logo=github&labelColor=black&color=black) |
+| [syncup](https://github.com/siddarthkay/syncup) | SyncUp -> open-source Syncthing client for iPhone and Android, with the daemon embedded via gomobile. On the [App Store](https://apps.apple.com/us/app/syncup-client/id6762605078) and [F-Droid](https://f-droid.org/en/packages/com.siddarthkay.syncup/) | ![](https://img.shields.io/github/stars/siddarthkay/syncup?style=flat&logo=github&labelColor=black&color=black) |
+| [null-pointer](https://github.com/siddarthkay/null-pointer) | React Native client for devnull, on the [App Store](https://apps.apple.com/us/app/null-pointer/id6825179027) | ![](https://img.shields.io/github/stars/siddarthkay/null-pointer?style=flat&logo=github&labelColor=black&color=black) |
 | [react-native-go](https://github.com/siddarthkay/react-native-go) | Starter template bridging a Go backend with a React Native client | ![](https://img.shields.io/github/stars/siddarthkay/react-native-go?style=flat&logo=github&labelColor=black&color=black) |
 | [react-native-nim](https://github.com/siddarthkay/react-native-nim) | Starter template connecting a Nim backend with React Native | ![](https://img.shields.io/github/stars/siddarthkay/react-native-nim?style=flat&logo=github&labelColor=black&color=black) |
+| [BladeRunner](https://bladerunner.sh) | Ephemeral GitHub Actions runners for iOS and macOS builds, one throwaway macOS VM per job | |
+| [AppDrop](https://appdrop.sh) | CLI-first distribution of iOS and Android builds through install links and QR codes | |
+| [discord-show-local-time](https://github.com/siddarthkay/discord-show-local-time) | Lightweight Go app that publishes your local time as a Discord Rich Presence status | ![](https://img.shields.io/github/stars/siddarthkay/discord-show-local-time?style=flat&logo=github&labelColor=black&color=black) |
 
-**Hardware Wallets & Embedded**
+### Work in the open
 
-| Project | Description | Stars |
+| Project | What I do there | Stars |
 |---|---|---|
-| [status-keycard](https://github.com/status-im/status-keycard) | JavaCard smart wallet for secure Ethereum transactions | ![](https://img.shields.io/github/stars/status-im/status-keycard?style=flat&logo=github&labelColor=black&color=black) |
-| [keycard-shell](https://github.com/keycard-tech/keycard-shell) | Modular, fully open-source hardware wallet | ![](https://img.shields.io/github/stars/keycard-tech/keycard-shell?style=flat&logo=github&labelColor=black&color=black) |
-| [keycard-cli](https://github.com/status-im/keycard-cli) | CLI tool for managing Keycards | ![](https://img.shields.io/github/stars/status-im/keycard-cli?style=flat&logo=github&labelColor=black&color=black) |
-| [keycard-go](https://github.com/status-im/keycard-go) | Go library for Status Keycard | ![](https://img.shields.io/github/stars/status-im/keycard-go?style=flat&logo=github&labelColor=black&color=black) |
-| [react-native-status-keycard](https://github.com/status-im/react-native-status-keycard) | React Native NFC library for Keycard | ![](https://img.shields.io/github/stars/status-im/react-native-status-keycard?style=flat&logo=github&labelColor=black&color=black) |
+| [status-im/status-app](https://github.com/status-im/status-app) | Build and release pipelines for desktop and mobile: Jenkins, Docker, Fastlane, Nix | ![](https://img.shields.io/github/stars/status-im/status-app?style=flat&logo=github&labelColor=black&color=black) |
+| [status-im/status-go](https://github.com/status-im/status-go) | CI, toolchain upgrades and cross-platform build fixes | ![](https://img.shields.io/github/stars/status-im/status-go?style=flat&logo=github&labelColor=black&color=black) |
+| [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1) | Hive integration tests in CI | ![](https://img.shields.io/github/stars/status-im/nimbus-eth1?style=flat&logo=github&labelColor=black&color=black) |
+| [status-im/nimbus-eth1-benchmarks](https://github.com/status-im/nimbus-eth1-benchmarks) | Block import benchmarking infrastructure and results | ![](https://img.shields.io/github/stars/status-im/nimbus-eth1-benchmarks?style=flat&logo=github&labelColor=black&color=black) |
+| [acid-info/logos-press-engine](https://github.com/acid-info/logos-press-engine) | Fixed a memory leak and an SSRF hole in OG image generation | ![](https://img.shields.io/github/stars/acid-info/logos-press-engine?style=flat&logo=github&labelColor=black&color=black) |
 
-**Web & Infrastructure**
-
-| Project | Description | Stars |
-|---|---|---|
-| [status-app](https://github.com/status-im/status-app) | Status App client -> React Native & QML | ![](https://img.shields.io/github/stars/status-im/status-app?style=flat&logo=github&labelColor=black&color=black) |
-| [nimbus-eth2](https://github.com/status-im/nimbus-eth2) | Nim implementation of the Ethereum Beacon Chain | ![](https://img.shields.io/github/stars/status-im/nimbus-eth2?style=flat&logo=github&labelColor=black&color=black) |
-| [logos-press-engine](https://github.com/acid-info/logos-press-engine) | Logos Press Engine website | ![](https://img.shields.io/github/stars/acid-info/logos-press-engine?style=flat&logo=github&labelColor=black&color=black) |
-| [nimbus-eth1-benchmarks](https://github.com/status-im/nimbus-eth1-benchmarks) | Eth1 import benchmark metrics for Nimbus | ![](https://img.shields.io/github/stars/status-im/nimbus-eth1-benchmarks?style=flat&logo=github&labelColor=black&color=black) |
-
-**Open Source Contributions**
+### Upstream contributions
 
 | Project | Contribution | Stars |
 |---|---|---|
+| [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) | Added xcbeautify and idb-companion, extended xcodeenv | ![](https://img.shields.io/github/stars/NixOS/nixpkgs?style=flat&logo=github&labelColor=black&color=black) |
 | [facebook/react-native](https://github.com/facebook/react-native) | Codegen refactoring -> abstracted parser logic into shared commons | ![](https://img.shields.io/github/stars/facebook/react-native?style=flat&logo=github&labelColor=black&color=black) |
-| [status-im/status-go](https://github.com/status-im/status-go) | CI fixes, Nim SDS build fixes, cross-platform path handling | ![](https://img.shields.io/github/stars/status-im/status-go?style=flat&logo=github&labelColor=black&color=black) |
+| [ethereum/hive](https://github.com/ethereum/hive) | Fixed hiveproxy Docker image builds | ![](https://img.shields.io/github/stars/ethereum/hive?style=flat&logo=github&labelColor=black&color=black) |
 | [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree) | Fixed macOS assembler compatibility with LLVM 21+, used in Nimbus | ![](https://img.shields.io/github/stars/OffchainLabs/hashtree?style=flat&logo=github&labelColor=black&color=black) |
+| [rjeczalik/notify](https://github.com/rjeczalik/notify) | Fixed a crash on Android x86_64 emulators | ![](https://img.shields.io/github/stars/rjeczalik/notify?style=flat&logo=github&labelColor=black&color=black) |
+| [tailwarden/komiser](https://github.com/tailwarden/komiser) | AWS RDS, CloudWatch and IAM resource support | ![](https://img.shields.io/github/stars/tailwarden/komiser?style=flat&logo=github&labelColor=black&color=black) |
 
-**Tools**
+---
 
-| Project | Description | Stars |
-|---|---|---|
-| [discord-show-local-time](https://github.com/siddarthkay/discord-show-local-time) | Lightweight Go app that publishes your local time as a Discord Rich Presence status | ![](https://img.shields.io/github/stars/siddarthkay/discord-show-local-time?style=flat&logo=github&labelColor=black&color=black) |
+### Writing
+
+Debugging write-ups with the measurements included, at [siddarthkay.com/blog](https://siddarthkay.com/blog):
+
+- [Building mobile CI/CD for a crypto app from scratch](https://siddarthkay.com/blog/building-mobile-cicd-status-app)
+- [A single config line was leaking 1.8GB in our Next.js app](https://siddarthkay.com/blog/og-image-memory-leak-nextjs)
+- [Upgrading React Native from 0.63 to 0.73 in a production app](https://siddarthkay.com/blog/react-native-upgrade-status-mobile)
+- [A kernel syscall was killing our Android app on x86_64](https://siddarthkay.com/blog/android-seccomp-epoll-crash)
+- [Six months of broken iOS builds, fixed by one environment variable](https://siddarthkay.com/blog/ios-build-fails-xcodebuild-not-xcode)
 
 ---
 
